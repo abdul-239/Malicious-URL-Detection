@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Login</title>
+</head>
+
+<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen">
+
+  <!-- MAIN HEADING -->
+  <h1 class="text-3xl font-bold text-indigo-600 mb-6 text-center">
+    Phishing Website Detection System
+  </h1>
+
+  <!-- LOGIN CARD -->
+  <div class="bg-white p-8 rounded shadow-md w-full max-w-md">
+
+    <h2 class="text-2xl font-bold mb-6 text-center">
+      Login
+    </h2>
+
+    {% if error %}
+      <p class="text-red-500 text-center mb-4">{{ error }}</p>
+    {% endif %}
+
+    <form method="POST">
+
+      <div class="mb-4">
+        <label class="block text-gray-700">Username</label>
+        <input type="text" name="username"
+          class="w-full mt-2 p-2 border rounded"
+          required>
+      </div>
+
+      <div class="mb-4">
+        <label class="block text-gray-700">Password</label>
+        <input type="password" name="password"
+          class="w-full mt-2 p-2 border rounded"
+          required>
+      </div>
+
+      <button class="w-full bg-indigo-500 text-white py-2 rounded hover:bg-indigo-600">
+        Login
+      </button>
+
+    </form>
+
+    <!-- OPTIONAL SUBTEXT -->
+    <p class="text-sm text-gray-500 text-center mt-4">
+      Secure login to access phishing detection tools
+    </p>
+
+  </div>
+
+</body>
+</html>
